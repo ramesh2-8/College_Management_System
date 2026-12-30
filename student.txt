@@ -1,0 +1,31 @@
+COLLEGE STUDENT DETAILS
+
+1. Roll No: 101
+   Name: Arun Kumar
+   Department: Computer Science
+   Year: II
+   Email: arun101@gmail.com
+
+2. Roll No: 102
+   Name: Priya Sharma
+   Department: Information Technology
+   Year: II
+   Email: priya102@gmail.com
+
+3. Roll No: 103
+   Name: Rahul Raj
+   Department: Mathematics
+   Year: I
+   Email: rahul103@gmail.com
+
+4. Roll No: 104
+   Name: Divya S
+   Department: Commerce
+   Year: III
+   Email: divya104@gmail.com
+
+5. Roll No: 105
+   Name: Karthik M
+   Department: Computer Science
+   Year: II
+   Email: karthik105@gmail.com
